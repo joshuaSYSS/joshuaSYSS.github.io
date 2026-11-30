@@ -89,10 +89,11 @@ In lexicographical order
 
 [Full List of My Projects](https://joshuasyss.github.io/misc/Projects)
 
-# COMMUNITY SERVICES
+# ACADEMIC AND COMMUNITY SERVICES
 - Founder & Lead Researcher, Social Logic, Hong Kong (Mar 2026 - Present)
   * An independent computational research initiative leveraging Algorithmic Game Theory and Mechanism Design to analyze and optimize Hong Kong’s socio-economic frameworks
   * [Visit our website](https://social-logic.github.io/)
+- World Wide Web Conference Reviewer (Nov 2026 - Dec 2026)
 - Hong Kong Joint Collegiate Programming Contest 2026 Problem Setter (Problem K) (Aug 2026)
 - Osijek Competitive Programming Camp Summer 2026 Helper (Aug 2026)
 - HKSC Database Mini Competition Logistics Volunteer (Apr 2026)
