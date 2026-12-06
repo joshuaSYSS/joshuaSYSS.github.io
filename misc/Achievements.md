@@ -1,6 +1,7 @@
 # Achievements
 ## Competitive Programming
 **2026**
+- The 2026 ICPC Asia Shanghai Regional Contest - Bronze Medal
 - The 12th China Collegiate Programming Contest, Leshan - Bronze Medal
 - The 2026 ICPC Online Challenge 1 powered by Huawei - #2549 out of 33953 (Top ~7.5%)
 - 2026 ICPC National Invitation Tournament (Shenzhen) - Bronze Medal
