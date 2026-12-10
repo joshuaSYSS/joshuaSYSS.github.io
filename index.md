@@ -66,8 +66,8 @@ In scholarship monetary value order
 
 # SELECTED ACHIEVEMENTS
 In chronological order
-- The 2026 ICPC Asia Shanghai Regional Contest - Bronze Medal (Dec 2026)
-- The 2026 ICPC Asia Shanghai Regional Contest - 顽强拼搏奖 (Dec 2026)
+- The 2026 International Collegiate Programming Contest Asia Shanghai Regional Contest - Bronze Medal (Dec 2026)
+- The 2026 International Collegiate Programming Contest Asia Shanghai Regional Contest - 顽强拼搏奖 (Dec 2026)
 - The 12th China Collegiate Programming Contest, Leshan - Bronze Medal (Nov 2026)
 - 2026 ICPC National Invitation Tournament (Shenzhen) - Bronze Medal (Apr 2026)
 - IEEEXtreme 19.0 Programming Competition - Hong Kong Champion (Oct 2025)
