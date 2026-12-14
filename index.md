@@ -67,7 +67,6 @@ In scholarship monetary value order
 # SELECTED ACHIEVEMENTS
 In chronological order
 - The 2026 International Collegiate Programming Contest Asia Shanghai Regional Contest - Bronze Medal (Dec 2026)
-- The 2026 International Collegiate Programming Contest Asia Shanghai Regional Contest - 顽强拼搏奖 (Dec 2026)
 - The 12th China Collegiate Programming Contest, Leshan - Bronze Medal (Nov 2026)
 - 2026 ICPC National Invitation Tournament (Shenzhen) - Bronze Medal (Apr 2026)
 - IEEEXtreme 19.0 Programming Competition - Hong Kong Champion (Oct 2025)
@@ -79,9 +78,6 @@ In lexicographical order
 - [CAVS: Consensus-based AI Verification System](https://www.kaggle.com/code/kuiwangchoi/cavs-consensus-based-ai-verification-system) (Jan 2026 - Apr 2026)
   * Led a 6‑person team to build a copyright verification prototype for AIGC images.
   * Designed a consensus algorithm using Python with 3 LLM judges (Stable Diffusion, OpenJourney, Segmind Tiny SD), achieving 70% agreement with copyrightable prompts
-- [Decent Traveling Salesman Problem Solver (DTSP)](https://github.com/joshuaSYSS/DTSP) (Oct 2026)
-  * Used PyTorch to train a model for solving symmetric TSP efficiently and accurately.
-  * Obtained an average gap of 3.36% in TSPLIB benchmarks with not more than 100 cities.
 - [Hong Kong Weather ETL Pipeline](https://hk-observator-weather-etl-pipeline.streamlit.app/) (May 2026 - Jun 2026)
   * Assembled an Extract-Transform-Load pipeline from the Hong Kong Observatory API using Python, SQL, Pandas, Docker, and Streamlit
   * Visualized and displayed temperatures using an interactive map for 25+ locations in Hong Kong
@@ -93,13 +89,13 @@ In lexicographical order
 - Founder & Lead Researcher, Social Logic, Hong Kong (Mar 2026 - Present)
   * An independent computational research initiative leveraging Algorithmic Game Theory and Mechanism Design to analyze and optimize Hong Kong’s socio-economic frameworks
   * [Visit our website](https://social-logic.github.io/)
-- World Wide Web Conference Reviewer (Nov 2026 - Dec 2026)
+- Osijek Competitive Programming Camp Winter 2027 Helper (Jan 2027)
+- ACM The World Wide Web Conference 2027 Reviewer (Nov 2026 - Dec 2026)
 - Hong Kong Joint Collegiate Programming Contest 2026 Problem Setter (Problem K) (Aug 2026)
 - Osijek Competitive Programming Camp Summer 2026 Helper (Aug 2026)
 - HKSC Database Mini Competition Logistics Volunteer (Apr 2026)
 
 # CERTIFICATES & PROGRAMS
-- Leadership Horizons Programme 2025-26 by LinkedIn Learning (Apr 2026 - Jul 2026)
 - Intro to Machine Learning, Kaggle (Nov 2026)
 - Google Data Analytics Professional Certificate, Coursera (Aug 2025)
 
