@@ -10,7 +10,8 @@ I am highly interested in the design and analysis of algorithms across various t
   * Dean's List ×3
   * Competitive Programming School Team Captain
   * Golden Key Club Member
-- Cross-Institutional General Education Course Enrolment Scheme, Hong Kong Baptist University, Hong Kong (Jan 2027 - May 2027)
+- Visiting Student, Hong Kong Baptist University, Hong Kong (Jan 2027 - Jun 2027)
+  * Selected as a participant to encroll in the Cross-Institutional General Education Course Enrolment Scheme
   * Studied the course: "To Fear or Not To Fear: The Coming of AI and What It Means for Our Communities" hosted in HKBU
 - Sing Yin Secondary School, Hong Kong (Sep 2018 - May 2024)
   * 2023/24 1st in Mathematics (Extended Part - Module 1)
