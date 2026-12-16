@@ -10,6 +10,8 @@ I am highly interested in the design and analysis of algorithms across various t
   * Dean's List ×3
   * Competitive Programming School Team Captain
   * Golden Key Club Member
+- Cross-Institutional GE Course Enrolment Scheme, Hong Kong Baptist University, Hong Kong (Jan 2027 - May 2027)
+  * Studied the course: "To Fear or Not To Fear: The Coming of AI and What It Means for Our Communities" hosted in HKBU
 - Sing Yin Secondary School, Hong Kong (Sep 2018 - May 2024)
   * 2023/24 1st in Mathematics (Extended Part - Module 1)
   * Competitive Programming School Team Member
@@ -25,7 +27,7 @@ I am highly interested in the design and analysis of algorithms across various t
   * Supervised by [Prof. Arpita Biswas](https://sites.google.com/view/arpitabiswas) and [Prof. Lirong Xia](https://people.cs.rutgers.edu/~lirong.xia/)
   * Research Topic: Strategic Fair Division
   * Research Keywords: Envy-freeness, Fair Allocation, Mechanism Design
-- Summer Research Internship, Bright Future Engineering Talent Hub, College of Engineering, CityU, Hong Kong (Mar 2024 - Jul 2024)
+- Summer Research Internship, Bright Future Engineering Talent Hub, CityU, Hong Kong (Mar 2024 - Jul 2024)
   * Supervised by [Prof. Jing Liao](https://scholars.cityu.edu.hk/en/persons/jingliao/)
   * Research Topic: AI Painting
   * Learnt and researched about state-of-the-art image and video generation models
